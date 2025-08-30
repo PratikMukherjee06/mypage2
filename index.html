@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WELCOME TO HMB</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Segoe UI", sans-serif;
+    }
+
+    body {
+      background: #f4f6f9;
+      color: #333;
+    }
+
+    header {
+      background: linear-gradient(90deg, #6a11cb, #2575fc);
+      padding: 20px;
+      text-align: center;
+      color: white;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+    }
+
+    nav {
+      background: #222;
+      padding: 10px 0;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    nav ul li a:hover {
+      color: #6a11cb;
+    }
+
+    .hero {
+      height: 60vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: url('https://picsum.photos/1200/600') center/cover no-repeat;
+      color: white;
+      text-shadow: 2px 2px 5px rgba(0,0,0,0.6);
+      flex-direction: column;
+    }
+
+    .hero h2 {
+      font-size: 6rem;
+      margin-bottom: 17px;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+    }
+
+    .about {
+      padding: 50px;
+      max-width: 1000px;
+      margin: auto;
+      text-align: center;
+    }
+
+    .about h2 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+    }
+
+    .about p {
+      font-size: 1.1rem;
+      line-height: 1.6;
+      color: #555;
+      margin-bottom: 20px;
+    }
+
+    /* Login Page */
+    .login-container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 80vh;
+      background: #e9eff5;
+    }
+
+    .login-box {
+      background: white;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+      width: 300px;
+      text-align: center;
+    }
+
+    .login-box h2 {
+      margin-bottom: 20px;
+      color: #6a11cb;
+    }
+
+    .login-box input {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+
+    .login-box button {
+      background: linear-gradient(90deg, #6a11cb, #2575fc);
+      color: white;
+      padding: 10px;
+      border: none;
+      border-radius: 5px;
+      width: 100%;
+      cursor: pointer;
+      font-size: 1rem;
+      transition: 0.3s;
+    }
+
+    .login-box button:hover {
+      background: linear-gradient(90deg, #2575fc, #6a11cb);
+    }
+
+    footer {
+      background: #222;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>HMB</h1>
+    <p>WELCOME TO A NEW WORLD</p>
+  </header>
+
+  <!-- Navigation -->
+  <nav>
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#login">Login</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h2>Let's Build Something Great with us</h2>
+    <p>A beautiful future planning</p>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about">
+    <h2>About This Website</h2>
+    <p>
+      We believe the future is something we create together, not something we wait for. Our mission is to inspire individuals and communities to take small steps today that lead to a brighter tomorrow. Through knowledge, innovation, and compassion, we aim to empower people to build a world filled with opportunity, sustainability, and hope.
+
+
+    <p>
+      At HMB , we focus on practical solutions that shape a better future. From promoting education and digital skills to supporting eco-friendly living and responsible choices, we are dedicated to turning ideas into real actions. Our goal is simple: to make the future not only brighter, but also kinder, smarter, and more sustainable for everyone.
+
+
+    </p>
+    <p>
+      A better future begins with us—all of us. That’s why our platform is built on the belief that collaboration and shared responsibility can create real change. We bring together dreamers, thinkers, and doers to exchange ideas, share knowledge, and inspire positive action. Together, we can shape a future where growth, equality, and well-being are for everyone. 
+    </p>
+  </section>
+
+  <!-- Login Section -->
+  <section id="login" class="login-container">
+    <div class="login-box">
+      <h2>Login</h2>
+      <form>
+        <input type="text" placeholder="Username" required>
+        <input type="password" placeholder="Password" required>
+        <button type="submit">Login</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 HMB (HIDE MASK BOYS) | All Rights Reserved</p>
+  </footer>
+
+</body>
+</html>
